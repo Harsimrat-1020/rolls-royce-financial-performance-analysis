@@ -7,6 +7,6 @@ Departmental financial variance and H2 forecasting analysis completed during the
 
 -**Files:**     https://github.com/Harsimrat-1020/rolls-royce-financial-performance-analysis/blob/main/Financial_Performance.pdf (presentation) 
 
-                                                      **and**   
+                                                        and  
                                                       
 https://github.com/Harsimrat-1020/rolls-royce-financial-performance-analysis/raw/refs/heads/main/Raw_Financial_Data.xlsx (dataset)
